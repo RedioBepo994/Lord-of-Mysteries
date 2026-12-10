@@ -96,3 +96,19 @@ header{
     border-radius: 2rem;
     text-decoration: none;
 }
+
+/********************************************** footer **********************************************/
+
+.footer{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 70.5rem;
+    justify-content: center;
+    background-color: #595959;
+    padding: 1rem;
+    margin: 2rem 0 0;
+}
+
+.footer p{
+    font-size: 1.11rem;
+}
