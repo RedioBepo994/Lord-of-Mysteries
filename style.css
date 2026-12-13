@@ -116,12 +116,38 @@ header{
 /********************************************** Characters **********************************************/
 
 .characters{
+    width: 50rem;
+    height: 17rem;
     background-color: #404040;
     display: flex;
     align-items: center;
-    border-radius: 0.25rem;
+    border-radius: 2rem;
+    padding: 2rem;
+    gap: 2rem;
+    margin: 1.4rem auto;
+}
+
+.characters-body{
+    flex: 1;
+    padding: 0;
 }
 
 .characters-image{
-    
+    width: 30%;
+    display: block;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    object-position: center;
+}
+
+.characters-body h2{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: normal;
+    margin: 0 0 3rem;
+}
+
+.characters-body p{
+    margin: 0;
+    font-size: 1.5rem;
 }
