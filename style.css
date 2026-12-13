@@ -151,3 +151,52 @@ header{
     margin: 0;
     font-size: 1.5rem;
 }
+
+/********************************************** Power **********************************************/
+
+.power{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: stretch;
+    margin: 1.4rem auto;
+}
+
+.power-bodyimage{
+    background-color: #404040;
+    width: 10rem;
+    height: 10rem;
+    border-radius: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.power-image{
+    width: 100%;
+    display: block;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+}
+
+.power-body{
+    background-color: #404040;
+    width: 30rem;
+    border-radius: 2rem;
+    padding: 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.power-body h2{
+    font-size: 2.1rem;
+    margin: -1rem 0 1.5rem;
+}
+
+.power-body p{
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: normal;
+}
