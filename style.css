@@ -64,7 +64,7 @@ header{
 
 .info-text{
     margin: 3rem auto 2rem;
-    font-size: 1.5rem;
+    font-size: 1.8rem;
 }
 
 /********************************************** Cards **********************************************/
@@ -78,7 +78,7 @@ header{
 
 .card{
     background: #3d3d3d;
-    border-radius: 40px;
+    border-radius: 1.2rem;
     text-align: center;
     align-items: center;
     box-sizing: border-box;
@@ -87,11 +87,12 @@ header{
 }
 
 .card h2{
-    font-size: 2rem;
+    font-size: 1.8rem;
     font-weight: 400;
 }
 
 .card p{
+    font-size: 1.2rem;
     margin: 5px 0 20px;
 }
 
@@ -118,19 +119,19 @@ header{
 }
 
 .footer p{
-    font-size: 1.11rem;
+    font-size: 1.1rem;
     margin: 0;
 }
 
 /********************************************** Characters **********************************************/
 
 .characters{
-    width: 50rem;
-    height: 17rem;
+    width: 40rem;
+    height: 14rem;
     background-color: #404040;
     display: flex;
     align-items: center;
-    border-radius: 2rem;
+    border-radius: 1.2rem;
     padding: 2rem;
     gap: 2rem;
     margin: 1.4rem auto;
@@ -142,23 +143,23 @@ header{
 }
 
 .characters-image{
-    width: 30%;
+    width: 25%;
     display: block;
     aspect-ratio: 1/1;
     object-fit: cover;
     object-position: center;
+    border-radius: 0.5rem;
 }
 
 .characters-body h2{
     text-align: center;
-    font-size: 3rem;
-    font-weight: normal;
-    margin: 0 0 3rem;
+    font-size: 1.8rem;
+    margin: 0 0 2rem;
 }
 
 .characters-body p{
     margin: 0;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
 }
 
 /********************************************** Power **********************************************/
@@ -175,7 +176,7 @@ header{
     background-color: #404040;
     width: 10rem;
     height: 10rem;
-    border-radius: 2rem;
+    border-radius: 1.2rem;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -191,7 +192,7 @@ header{
 .power-body{
     background-color: #404040;
     width: 30rem;
-    border-radius: 2rem;
+    border-radius: 1.2rem;
     padding: 2rem;
     text-align: center;
     display: flex;
@@ -200,13 +201,13 @@ header{
 }
 
 .power-body h2{
-    font-size: 2.1rem;
+    font-size: 1.8rem;
     margin: -1rem 0 1.5rem;
 }
 
 .power-body p{
     margin: 0;
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: normal;
 }
 
@@ -222,10 +223,13 @@ header{
 
 .language .language-title{
     background-color: #404040;
-    border-radius: 1rem;
+    border-radius: 1.2rem;
     padding: 0.5rem 1rem;
     font-weight: normal;
-    font-size: 1rem;
+}
+
+.language .language-title h2{
+    font-size: 1.8rem;
 }
 
 .language .language-image{
@@ -262,7 +266,7 @@ header{
 }
 
 .god .god-body h2{
-    font-size: 2.5rem;
+    font-size: 1.8rem;
     margin: 0 0 1rem;
 }
 
