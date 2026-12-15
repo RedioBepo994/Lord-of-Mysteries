@@ -57,13 +57,14 @@ header{
 .city-image{
     display: block;
     width: 100%;
+    max-width: 60%;
     height: auto;
     margin: 0 auto;
 }
 
 .info-text{
     margin: 3rem auto 2rem;
-    font-size: 2rem;
+    font-size: 1.5rem;
 }
 
 /********************************************** Cards **********************************************/
