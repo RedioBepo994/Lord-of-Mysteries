@@ -8,6 +8,13 @@ body{
     background-color: #1D242C;
     color: #e0e0e0;
     font-family: serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex: 1;
 }
 
 header{
@@ -111,6 +118,7 @@ header{
 
 .footer p{
     font-size: 1.11rem;
+    margin: 0;
 }
 
 /********************************************** Characters **********************************************/
