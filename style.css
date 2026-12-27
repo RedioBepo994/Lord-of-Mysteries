@@ -167,6 +167,12 @@ header{
     padding: 2rem;
     gap: 2rem;
     margin: 1.4rem auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.characters:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #000000d1;
 }
 
 .characters-body{
