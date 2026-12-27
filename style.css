@@ -4,6 +4,17 @@
     padding: 0;
 }
 
+@keyframes slide-in{
+    From{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: none;
+    }
+}
+
 body{
     background-color: #1D242C;
     color: #e0e0e0;
@@ -27,11 +38,12 @@ header{
     z-index: 100;
 }
 
+
+/********************************************** info **********************************************/
+
 .LOTM-logo{
     width: 6%;
 }
-
-/********************************************** info **********************************************/
 
 .horizontal{
     margin: 7px 50px;
@@ -55,6 +67,12 @@ header{
     text-align: center;
     padding: 2.5rem 1.5rem;
     text-align: center;
+}
+
+.info-title{
+    font-size: 2.5rem;
+    font-weight: normal;
+    margin-bottom: 1.5rem;
 }
 
 .city-image{
@@ -87,6 +105,12 @@ header{
     box-sizing: border-box;
     border-radius: 30px;
     padding: 2rem;
+    transition: transform 0.3s ease, box-shadow 0.3 ease;
+}
+
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #000000d1;
 }
 
 .card h2{
@@ -107,6 +131,11 @@ header{
     color: #383838;
     border-radius: 2rem;
     text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.card a:hover{
+    background-color: #F2C36D;
 }
 
 /********************************************** footer **********************************************/
@@ -252,12 +281,22 @@ header{
     justify-content: center;
     gap: 4rem;
     margin: 3rem auto;
+    animation: slide-in 0.8s ease both;
 }
 
 .god .god-image{
     width: 100%;
     max-width: 15rem;
     display:block;
+    border-radius: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 0 0 transparent;
+}
+
+
+.god:hover .god-image{
+    transform: translateY(-6px);
+    box-shadow: 0 0 2.3rem var(--glow, #b50404);
 }
 
 .god .god-body{
