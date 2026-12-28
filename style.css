@@ -62,6 +62,10 @@ header{
     color: #997a42;
 }
 
+.horizontal a.active{
+    border-bottom: 2px solid #F2C36D;
+}
+
 .info{
     width: auto;
     text-align: center;
