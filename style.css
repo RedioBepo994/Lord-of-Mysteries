@@ -366,6 +366,7 @@ header{
     max-width: 17%;
     display: block;
     border-radius: 0.5rem;
+    box-shadow: 0 0 3rem
 }
 
 .history .history-body{
@@ -378,6 +379,10 @@ header{
 
 .history .history-body p{
     font-size: 1.2rem;
+}
+
+.history .history-body p + p{
+    margin-top: 1rem;
 }
 
 /********************************************** Group **********************************************/
