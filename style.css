@@ -208,12 +208,17 @@ header{
     gap: 2rem;
     align-items: stretch;
     margin: 1.4rem auto;
+    transition: transform 0.3s ease;
+}
+
+.power:hover{
+    transform: translateY(-6px);
 }
 
 .power-bodyimage{
     background-color: #404040;
     width: 10rem;
-    height: 10rem;
+    min-height: 10rem;
     border-radius: 1.2rem;
     display: flex;
     align-items: center;
